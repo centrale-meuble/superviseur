@@ -1,0 +1,206 @@
+import 'package:flutter/material.dart';
+
+class AppLocalizations {
+  final Locale locale;
+
+  AppLocalizations(this.locale);
+
+  static AppLocalizations of(BuildContext context) {
+    return Localizations.of<AppLocalizations>(context, AppLocalizations)!;
+  }
+
+  static const LocalizationsDelegate<AppLocalizations> delegate =
+  _AppLocalizationsDelegate();
+
+  static final Map<String, Map<String, String>> _localizedValues = {
+    'fr': {
+      'app_title': 'Centrale Meuble',
+      'connection': 'Connexion',
+      'database': 'Base de données',
+      'username': "Nom d'utilisateur",
+      'password': 'Mot de passe',
+      'login': 'Connexion',
+      'select_database': 'Sélectionner la base de données',
+      'loading': 'Chargement...',
+      'error': 'Erreur',
+      'refresh': 'Actualiser',
+      'manufacturing_orders': 'Ordres de Fabrication',
+      'remember_me': 'Se souvenir de moi',
+      'logout': 'Déconnexion',
+      'work_orders': 'Ordres de Travail',
+      'no_work_orders': 'Aucun ordre de travail',
+      'tap_to_view': 'Appuyez pour voir les détails',
+      'operation': 'Opération',
+      'name': 'Nom',
+      'product': 'Produit',
+      'production': 'Production',
+      'employee': 'Employé',
+      'select_employee': 'Sélectionner un employé',
+      'workcenter': 'Centre de travail',
+      'select_workcenter': 'Sélectionner un centre de travail',
+      'duration': 'Durée',
+      'expected': 'Prévue',
+      'actual': 'Réelle',
+      'progress': 'Progrès',
+      'dates': 'Dates',
+      'planned_start': 'Début prévu',
+      'planned_end': 'Fin prévue',
+      'actual_start': 'Début réel',
+      'actual_end': 'Fin réelle',
+      'next_work_order': 'Prochain ordre de travail',
+      'save': 'Enregistrer',
+      'saving': 'Enregistrement...',
+      'success_message': 'Modifications enregistrées avec succès',
+      'error_message': 'Erreur lors de l\'enregistrement',
+      'no_data': 'Aucune donnée disponible',
+      'waiting': 'En attente',
+      'pending': 'En attente',
+      'ready': 'Prêt',
+      'progress': 'En cours',
+      'done': 'Terminé',
+      'cancel': 'Annulé',
+      'confirmed': 'Confirmé',
+      'available': 'Disponible',
+      'busy': 'Occupé',
+      'none': 'Aucun',
+      'unknown': 'Inconnu',
+      'no_employee': 'Non assigné',
+      'no_operation': 'Aucune opération',
+      'no_workcenter': 'Aucun centre de travail',
+      'search': 'Rechercher',
+      'search_hint': 'Rechercher un ordre...',
+      'no_results': 'Aucun résultat trouvé',
+      'no_manufacturing_orders': 'Aucun ordre de fabrication',
+      'search_work_order': 'Rechercher une opération...',
+      'no_work_orders': 'Aucun ordre de travail',
+      'logout_title': 'Déconnexion',
+      'logout_message': 'Êtes-vous sûr de vouloir vous déconnecter ?',
+      'yes': 'Oui',
+      'no': 'Non',
+      'cancel': 'Annuler',
+      'terminate_operation': 'Terminer l\'opération',
+      'confirm_termination': 'Confirmer le processus',
+      'confirm_termination_message': 'Si vous souhaitez une confirmation, tapez ok',
+      'type_ok_to_confirm': 'Tapez "ok" pour confirmer',
+      'confirm': 'Confirmer',
+      'operation_terminated': 'Opération terminée avec succès',
+      'terminating': 'En cours...',
+      'please_type_ok': 'Veuillez taper "ok" pour confirmer',
+      'select_department': 'Sélectionner le département',
+      'select_department_message': 'Veuillez choisir votre département pour continuer',
+      'confection': 'Confection',
+      'coupe_divers': 'Coupe Divers',
+      'menuiserie': 'Menuiserie',
+      'tapisserie': 'Tapisserie',
+      'confirm': 'Confirmer',
+      'department_required': 'Veuillez sélectionner un département',
+      'view_instructions': 'Voir Instructions',
+      'session_expired': 'Session expirée. Veuillez vous reconnecter.',
+
+    },
+    'ar': {
+      'app_title': 'سنترال ميبل',
+      'connection': 'اتصال',
+      'database': 'قاعدة البيانات',
+      'username': 'اسم المستخدم',
+      'password': 'كلمة المرور',
+      'login': 'تسجيل الدخول',
+      'select_database': 'اختر قاعدة البيانات',
+      'loading': 'جاري التحميل...',
+      'error': 'خطأ',
+      'refresh': 'تحديث',
+      'manufacturing_orders': 'أوامر التصنيع',
+      'remember_me': 'تذكرني',
+      'logout': 'تسجيل الخروج',
+      'work_orders': 'أوامر العمل',
+      'no_work_orders': 'لا توجد أوامر عمل',
+      'tap_to_view': 'اضغط لعرض التفاصيل',
+      'operation': 'العملية',
+      'name': 'الاسم',
+      'product': 'المنتج',
+      'production': 'الإنتاج',
+      'employee': 'الموظف',
+      'select_employee': 'اختر موظف',
+      'workcenter': 'مركز العمل',
+      'select_workcenter': 'اختر مركز العمل',
+      'duration': 'المدة',
+      'expected': 'المتوقعة',
+      'actual': 'الفعلية',
+      'progress': 'التقدم',
+      'dates': 'التواريخ',
+      'planned_start': 'البداية المخططة',
+      'planned_end': 'النهاية المخططة',
+      'actual_start': 'البداية الفعلية',
+      'actual_end': 'النهاية الفعلية',
+      'next_work_order': 'أمر العمل التالي',
+      'save': 'حفظ',
+      'saving': 'جاري الحفظ...',
+      'success_message': 'تم حفظ التغييرات بنجاح',
+      'error_message': 'خطأ في الحفظ',
+      'no_data': 'لا توجد بيانات متاحة',
+      'waiting': 'في الانتظار',
+      'pending': 'قيد الانتظار',
+      'ready': 'جاهز',
+      'progress': 'قيد التنفيذ',
+      'done': 'مكتمل',
+      'cancel': 'ملغى',
+      'confirmed': 'مؤكد',
+      'available': 'متاح',
+      'busy': 'مشغول',
+      'none': 'لا يوجد',
+      'unknown': 'غير معروف',
+      'no_employee': 'غير محدد',
+      'no_operation': 'لا توجد عملية',
+      'no_workcenter': 'لا يوجد مركز عمل',
+      'search': 'بحث',
+      'search_hint': 'ابحث عن أمر...',
+      'no_results': 'لا توجد نتائج',
+      'no_manufacturing_orders': 'لا توجد أوامر تصنيع',
+      'search_work_order': 'ابحث عن عملية...',
+      'no_work_orders': 'لا توجد أوامر عمل',
+      'logout_title': 'تسجيل الخروج',
+      'logout_message': 'هل أنت متأكد من تسجيل الخروج؟',
+      'yes': 'نعم',
+      'no': 'لا',
+      'cancel': 'إلغاء',
+      'terminate_operation': 'إنهاء العملية',
+      'confirm_termination': 'تأكيد العملية',
+      'confirm_termination_message': 'إذا كنت ترغب في التأكيد، اكتب ok',
+      'type_ok_to_confirm': 'اكتب "ok" للتأكيد',
+      'confirm': 'تأكيد',
+      'operation_terminated': 'تم إنهاء العملية بنجاح',
+      'terminating': 'جاري الإنهاء...',
+      'please_type_ok': 'يرجى كتابة "ok" للتأكيد',
+      'select_department': 'اختر القسم',
+      'select_department_message': 'يرجى اختيار قسمك للمتابعة',
+      'confection': 'الخياطة',
+      'coupe_divers': 'القص المتنوع',
+      'menuiserie': 'النجارة',
+      'tapisserie': 'التنجيد',
+      'confirm': 'تأكيد',
+      'department_required': 'يرجى اختيار قسم',
+      'view_instructions': 'عرض التعليمات',
+      'session_expired': 'انتهت الجلسة. الرجاء تسجيل الدخول مرة أخرى.',
+    },
+  };
+
+  String translate(String key) {
+    return _localizedValues[locale.languageCode]?[key] ?? key;
+  }
+}
+
+class _AppLocalizationsDelegate
+    extends LocalizationsDelegate<AppLocalizations> {
+  const _AppLocalizationsDelegate();
+
+  @override
+  bool isSupported(Locale locale) => ['fr', 'ar'].contains(locale.languageCode);
+
+  @override
+  Future<AppLocalizations> load(Locale locale) async {
+    return AppLocalizations(locale);
+  }
+
+  @override
+  bool shouldReload(_AppLocalizationsDelegate old) => false;
+}
